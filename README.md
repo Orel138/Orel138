@@ -29,7 +29,7 @@ My fascination with technology extends beyond my professional life, finding root
 
 🌐 On my GitHub, I love to share projects close to my heart, reflecting my journey and discoveries in embedded systems, particularly focusing on STM32 projects.
 
-🍽️ "Your body is a reflection of what you eat" they say, and in that spirit, I'd say I'm a 🧁
+🍽️ "Your body is a reflection of what you eat" they say, and in that spirit, I'd say I'm a 🍦
 
 🍹 Outside of tech, I have a budding interest in mixology. Learning the art of crafting beautiful cocktails not only satisfies my curiosity but also adds a touch of elegance to my day. Speaking of which, check out the <a href="#cocktail">"Cocktail of the Day"</a> section below!
 
@@ -64,7 +64,7 @@ Random Stuff (for fun)
 
 <details>
   <summary>🥠 Fortune cookie</summary>
-Q:	How much does it cost to ride the Unibus?A:	2 bits.
+You'll feel devilish tonight.  Toss dynamite caps under a flamenco dancer'sheel.
 </details>
 
 <details>
@@ -74,19 +74,20 @@ Q:	How much does it cost to ride the Unibus?A:	2 bits.
 <div align="center">
   <table>
     <tr>
-      <td><div align="center"><strong>Brandy Flip</strong></div></td>
+      <td><div align="center"><strong>Thai Iced Coffee</strong></div></td>
     </tr>
     <tr>
-      <td><div align="center"><img alt="Cocktail Image" src="https://www.thecocktaildb.com/images/media/drink/6ty09d1504366461.jpg/preview" /></div></td>
+      <td><div align="center"><img alt="Cocktail Image" src="https://www.thecocktaildb.com/images/media/drink/rqpypv1441245650.jpg/preview" /></div></td>
     </tr>
     <tr>
-      <td><b>Type of glass:</b> Whiskey sour glass</td>
+      <td><b>Type of glass:</b> Highball glass</td>
     </tr>
     <tr>
-      <td><b>Ingredients:</b> 2 oz  Brandy, 1 whole  Egg, 1 tsp superfine  Sugar, 1/2 oz  Light cream, 1/8 tsp grated  Nutmeg</td>
+      <td><b>Ingredients:</b> black Coffee, Sugar, pods
+ Cream, Cardamom</td>
     </tr>
     <tr>
-      <td><b>Instructions:</b> In a shaker half-filled with ice cubes, combine the brandy, egg, sugar, and cream. Shake well. Strain into a sour glass and garnish with the nutmeg.</td>
+      <td><b>Instructions:</b> Prepare a pot of coffee at a good European strength. In the ground coffee, add 2 or 3 freshly ground cardamom pods. Sweeten while hot, then cool quickly. Serve in highball glass over ice, with cream. To get the layered effect, place a spoon atop the coffee and pour the milk carefully into the spoon so that it floats on the top of the coffee.</td>
     </tr>
   </table>
 </div>
@@ -97,13 +98,13 @@ Q:	How much does it cost to ride the Unibus?A:	2 bits.
 <br>
 </details>
 
-**33 day before 2027 ⏱** days before new year
+**32 day before 2027 ⏱** days before new year
 
 <div align="left">
-  Today's weather for <img src="https://cdn-icons-png.flaticon.com/512/197/197560.png" width="13"/> <b>Grenoble, France</b>: <b>7°C (felt 6.83°C), clear sky</b>.
+  Today's weather for <img src="https://cdn-icons-png.flaticon.com/512/197/197560.png" width="13"/> <b>Grenoble, France</b>: <b>2°C (felt 1.98°C), broken clouds</b>.
   </div>
 <div align="left">
-  The sun ☀️ rise 🌄 at 07:51 and sets 🌇 at 16:58
+  The sun ☀️ rise 🌄 at 07:52 and sets 🌇 at 16:57
   </div>
 <br>
 
@@ -117,7 +118,7 @@ Q:	How much does it cost to ride the Unibus?A:	2 bits.
   </div>
 <div align="center">
   <sub>
-  Last update on Sat Nov 28 2026
+  Last update on Sun Nov 29 2026
   </div>
 <br>
 
