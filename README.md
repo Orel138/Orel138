@@ -4,7 +4,7 @@
 <h1 align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner_dark_theme/dark-banner-1.png">
-    <source media="(prefers-color-scheme: light)" srcset="assets/banner_light_theme/light-banner-darth-vader.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner_light_theme/light-banner-lego-minifigure.png">
     <img alt="TEXT" src="assets/banner_light_theme/<#banner_light>">
   </picture>
 </h1>
@@ -29,7 +29,7 @@ My fascination with technology extends beyond my professional life, finding root
 
 🌐 On my GitHub, I love to share projects close to my heart, reflecting my journey and discoveries in embedded systems, particularly focusing on STM32 projects.
 
-🍽️ "Your body is a reflection of what you eat" they say, and in that spirit, I'd say I'm a 🍨
+🍽️ "Your body is a reflection of what you eat" they say, and in that spirit, I'd say I'm a 🥨
 
 🍹 Outside of tech, I have a budding interest in mixology. Learning the art of crafting beautiful cocktails not only satisfies my curiosity but also adds a touch of elegance to my day. Speaking of which, check out the <a href="#cocktail">"Cocktail of the Day"</a> section below!
 
@@ -64,7 +64,7 @@ Random Stuff (for fun)
 
 <details>
   <summary>🥠 Fortune cookie</summary>
-Stop!  There was first a game of blindman's buff.  Of course there was.And I no more believe Topper was really blind than I believe he had eyesin his boots.  My opinion is, that it was a done thing between him andScrooge's nephew; and that the Ghost of Christmas Present knew it.  Theway he went after that plump sister in the lace tucker, was an outrageon the credulity of human nature.
+There is a 20% chance of tomorrow.
 </details>
 
 <details>
@@ -74,19 +74,19 @@ Stop!  There was first a game of blindman's buff.  Of course there was.And I no 
 <div align="center">
   <table>
     <tr>
-      <td><div align="center"><strong>Between The Sheets</strong></div></td>
+      <td><div align="center"><strong>Mississippi Planters Punch</strong></div></td>
     </tr>
     <tr>
-      <td><div align="center"><img alt="Cocktail Image" src="https://www.thecocktaildb.com/images/media/drink/of1rj41504348346.jpg/preview" /></div></td>
+      <td><div align="center"><img alt="Cocktail Image" src="https://www.thecocktaildb.com/images/media/drink/urpyqs1439907531.jpg/preview" /></div></td>
     </tr>
     <tr>
-      <td><b>Type of glass:</b> Cocktail glass</td>
+      <td><b>Type of glass:</b> Collins glass</td>
     </tr>
     <tr>
-      <td><b>Ingredients:</b> 1 oz  Brandy, 1 oz  Light rum, 1 oz  Triple sec, 1 oz  Lemon juice</td>
+      <td><b>Ingredients:</b> 1 oz  Brandy, 1/2 oz  Light rum, 1/2 oz  Bourbon, Juice of 1/2 Lemon, 1 tblsp Powdered sugar, Carbonated water</td>
     </tr>
     <tr>
-      <td><b>Instructions:</b> Pour all ingredients into shaker with ice cubes, shake, strain into chilled cocktail glass.</td>
+      <td><b>Instructions:</b> Shake all ingredients (except carbonated water) with ice and strain into a collins glass over ice cubes. Fill with carbonated water, stir, and serve.</td>
     </tr>
   </table>
 </div>
@@ -97,13 +97,13 @@ Stop!  There was first a game of blindman's buff.  Of course there was.And I no 
 <br>
 </details>
 
-**29 day before 2027 ⏱** days before new year
+**28 day before 2027 ⏱** days before new year
 
 <div align="left">
   Today's weather for <img src="https://cdn-icons-png.flaticon.com/512/197/197560.png" width="13"/> <b>Grenoble, France</b>: <b>-1°C (felt -1.35°C), overcast clouds</b>.
   </div>
 <div align="left">
-  The sun ☀️ rise 🌄 at 07:57 and sets 🌇 at 16:56
+  The sun ☀️ rise 🌄 at 07:58 and sets 🌇 at 16:55
   </div>
 <br>
 
@@ -117,7 +117,7 @@ Stop!  There was first a game of blindman's buff.  Of course there was.And I no 
   </div>
 <div align="center">
   <sub>
-  Last update on Thu Dec 03 2026
+  Last update on Fri Dec 04 2026
   </div>
 <br>
 
