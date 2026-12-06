@@ -29,7 +29,7 @@ My fascination with technology extends beyond my professional life, finding root
 
 🌐 On my GitHub, I love to share projects close to my heart, reflecting my journey and discoveries in embedded systems, particularly focusing on STM32 projects.
 
-🍽️ "Your body is a reflection of what you eat" they say, and in that spirit, I'd say I'm a 🧁
+🍽️ "Your body is a reflection of what you eat" they say, and in that spirit, I'd say I'm a 🍕
 
 🍹 Outside of tech, I have a budding interest in mixology. Learning the art of crafting beautiful cocktails not only satisfies my curiosity but also adds a touch of elegance to my day. Speaking of which, check out the <a href="#cocktail">"Cocktail of the Day"</a> section below!
 
@@ -64,7 +64,7 @@ Random Stuff (for fun)
 
 <details>
   <summary>🥠 Fortune cookie</summary>
-You are sick, twisted and perverted.  I like that in a person.
+Your fly might be open (but don't check it just now).
 </details>
 
 <details>
@@ -74,19 +74,19 @@ You are sick, twisted and perverted.  I like that in a person.
 <div align="center">
   <table>
     <tr>
-      <td><div align="center"><strong>Between The Sheets</strong></div></td>
+      <td><div align="center"><strong>Kioki Coffee</strong></div></td>
     </tr>
     <tr>
-      <td><div align="center"><img alt="Cocktail Image" src="https://www.thecocktaildb.com/images/media/drink/of1rj41504348346.jpg/preview" /></div></td>
+      <td><div align="center"><img alt="Cocktail Image" src="https://www.thecocktaildb.com/images/media/drink/uppqty1441247374.jpg/preview" /></div></td>
     </tr>
     <tr>
-      <td><b>Type of glass:</b> Cocktail glass</td>
+      <td><b>Type of glass:</b> Coffee mug</td>
     </tr>
     <tr>
-      <td><b>Ingredients:</b> 1 oz  Brandy, 1 oz  Light rum, 1 oz  Triple sec, 1 oz  Lemon juice</td>
+      <td><b>Ingredients:</b> 1 oz  Kahlua, 1/2 oz  Brandy, Coffee</td>
     </tr>
     <tr>
-      <td><b>Instructions:</b> Pour all ingredients into shaker with ice cubes, shake, strain into chilled cocktail glass.</td>
+      <td><b>Instructions:</b> Stir. Add whipped cream to the top.</td>
     </tr>
   </table>
 </div>
@@ -97,13 +97,13 @@ You are sick, twisted and perverted.  I like that in a person.
 <br>
 </details>
 
-**26 day before 2027 ⏱** days before new year
+**25 day before 2027 ⏱** days before new year
 
 <div align="left">
-  Today's weather for <img src="https://cdn-icons-png.flaticon.com/512/197/197560.png" width="13"/> <b>Grenoble, France</b>: <b>7°C (felt 6.93°C), few clouds</b>.
+  Today's weather for <img src="https://cdn-icons-png.flaticon.com/512/197/197560.png" width="13"/> <b>Grenoble, France</b>: <b>4°C (felt 4.01°C), broken clouds</b>.
   </div>
 <div align="left">
-  The sun ☀️ rise 🌄 at 07:59 and sets 🌇 at 16:55
+  The sun ☀️ rise 🌄 at 08:00 and sets 🌇 at 16:55
   </div>
 <br>
 
@@ -117,7 +117,7 @@ You are sick, twisted and perverted.  I like that in a person.
   </div>
 <div align="center">
   <sub>
-  Last update on Sat Dec 05 2026
+  Last update on Sun Dec 06 2026
   </div>
 <br>
 
