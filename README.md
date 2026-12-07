@@ -4,7 +4,7 @@
 <h1 align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner_dark_theme/dark-banner-1.png">
-    <source media="(prefers-color-scheme: light)" srcset="assets/banner_light_theme/light-banner-lego-minifigure.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner_light_theme/light-banner-1.png">
     <img alt="TEXT" src="assets/banner_light_theme/<#banner_light>">
   </picture>
 </h1>
@@ -29,7 +29,7 @@ My fascination with technology extends beyond my professional life, finding root
 
 🌐 On my GitHub, I love to share projects close to my heart, reflecting my journey and discoveries in embedded systems, particularly focusing on STM32 projects.
 
-🍽️ "Your body is a reflection of what you eat" they say, and in that spirit, I'd say I'm a 🍕
+🍽️ "Your body is a reflection of what you eat" they say, and in that spirit, I'd say I'm a 🍿
 
 🍹 Outside of tech, I have a budding interest in mixology. Learning the art of crafting beautiful cocktails not only satisfies my curiosity but also adds a touch of elegance to my day. Speaking of which, check out the <a href="#cocktail">"Cocktail of the Day"</a> section below!
 
@@ -64,7 +64,7 @@ Random Stuff (for fun)
 
 <details>
   <summary>🥠 Fortune cookie</summary>
-Your fly might be open (but don't check it just now).
+Be free and open and breezy!  Enjoy!  Things won't get any better soget used to it.
 </details>
 
 <details>
@@ -74,19 +74,19 @@ Your fly might be open (but don't check it just now).
 <div align="center">
   <table>
     <tr>
-      <td><div align="center"><strong>Kioki Coffee</strong></div></td>
+      <td><div align="center"><strong>Vodka Lemon</strong></div></td>
     </tr>
     <tr>
-      <td><div align="center"><img alt="Cocktail Image" src="https://www.thecocktaildb.com/images/media/drink/uppqty1441247374.jpg/preview" /></div></td>
+      <td><div align="center"><img alt="Cocktail Image" src="https://www.thecocktaildb.com/images/media/drink/mql55h1643820632.jpg/preview" /></div></td>
     </tr>
     <tr>
-      <td><b>Type of glass:</b> Coffee mug</td>
+      <td><b>Type of glass:</b> Highball glass</td>
     </tr>
     <tr>
-      <td><b>Ingredients:</b> 1 oz  Kahlua, 1/2 oz  Brandy, Coffee</td>
+      <td><b>Ingredients:</b> 5 cl Vodka, 7 cl Lemon Juice, 1 Slice Lemon Peel, cubes Ice</td>
     </tr>
     <tr>
-      <td><b>Instructions:</b> Stir. Add whipped cream to the top.</td>
+      <td><b>Instructions:</b> The vodka lemon is prepared directly in a highball glass or in a large tumbler: put 6-7 ice cubes in the glass, pour the vodka, lemonade and mix with a bar spoon. Finally decorate with a slice of lemon and, if you prefer, add a few mint leaves. Your vodka lemon is ready to be served.</td>
     </tr>
   </table>
 </div>
@@ -97,13 +97,13 @@ Your fly might be open (but don't check it just now).
 <br>
 </details>
 
-**25 day before 2027 ⏱** days before new year
+**24 day before 2027 ⏱** days before new year
 
 <div align="left">
-  Today's weather for <img src="https://cdn-icons-png.flaticon.com/512/197/197560.png" width="13"/> <b>Grenoble, France</b>: <b>4°C (felt 4.01°C), broken clouds</b>.
+  Today's weather for <img src="https://cdn-icons-png.flaticon.com/512/197/197560.png" width="13"/> <b>Grenoble, France</b>: <b>2°C (felt 2.28°C), scattered clouds</b>.
   </div>
 <div align="left">
-  The sun ☀️ rise 🌄 at 08:00 and sets 🌇 at 16:55
+  The sun ☀️ rise 🌄 at 08:01 and sets 🌇 at 16:55
   </div>
 <br>
 
@@ -117,7 +117,7 @@ Your fly might be open (but don't check it just now).
   </div>
 <div align="center">
   <sub>
-  Last update on Sun Dec 06 2026
+  Last update on Mon Dec 07 2026
   </div>
 <br>
 
