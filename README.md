@@ -4,7 +4,7 @@
 <h1 align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner_dark_theme/dark-banner-1.png">
-    <source media="(prefers-color-scheme: light)" srcset="assets/banner_light_theme/light-banner-1.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner_light_theme/light-banner-lego-minifigure.png">
     <img alt="TEXT" src="assets/banner_light_theme/<#banner_light>">
   </picture>
 </h1>
@@ -29,7 +29,7 @@ My fascination with technology extends beyond my professional life, finding root
 
 🌐 On my GitHub, I love to share projects close to my heart, reflecting my journey and discoveries in embedded systems, particularly focusing on STM32 projects.
 
-🍽️ "Your body is a reflection of what you eat" they say, and in that spirit, I'd say I'm a 🍧
+🍽️ "Your body is a reflection of what you eat" they say, and in that spirit, I'd say I'm a 🧇
 
 🍹 Outside of tech, I have a budding interest in mixology. Learning the art of crafting beautiful cocktails not only satisfies my curiosity but also adds a touch of elegance to my day. Speaking of which, check out the <a href="#cocktail">"Cocktail of the Day"</a> section below!
 
@@ -64,7 +64,7 @@ Random Stuff (for fun)
 
 <details>
   <summary>🥠 Fortune cookie</summary>
-Q:	How many hardware engineers does it take to change a light bulb?A:	None.  We'll fix it in software.Q:	How many system programmers does it take to change a light bulb?A:	None.  The application can work around it.Q:	How many software engineers does it take to change a light bulb?A:	None.  We'll document it in the manual.Q:	How many tech writers does it take to change a light bulb?A:	None.  The user can figure it out.
+Q:	Minnesotans ask, "Why aren't there more pharmacists from Alabama?"A:	Easy.  It's because they can't figure out how to get the little	bottles into the typewriter.
 </details>
 
 <details>
@@ -74,19 +74,19 @@ Q:	How many hardware engineers does it take to change a light bulb?A:	None.  We'
 <div align="center">
   <table>
     <tr>
-      <td><div align="center"><strong>Blue Lagoon</strong></div></td>
+      <td><div align="center"><strong>Casino</strong></div></td>
     </tr>
     <tr>
-      <td><div align="center"><img alt="Cocktail Image" src="https://www.thecocktaildb.com/images/media/drink/5wm4zo1582579154.jpg/preview" /></div></td>
+      <td><div align="center"><img alt="Cocktail Image" src="https://www.thecocktaildb.com/images/media/drink/1mvjxg1504348579.jpg/preview" /></div></td>
     </tr>
     <tr>
-      <td><b>Type of glass:</b> Highball glass</td>
+      <td><b>Type of glass:</b> Cocktail glass</td>
     </tr>
     <tr>
-      <td><b>Ingredients:</b> 1 oz  Vodka, 1 oz  Blue Curacao, Lemonade, Cherry</td>
+      <td><b>Ingredients:</b> 2 oz  Gin, 1/4 tsp  Maraschino liqueur, 1/4 tsp  Lemon juice, 2 dashes  Orange bitters, 1  Cherry</td>
     </tr>
     <tr>
-      <td><b>Instructions:</b> Pour vodka and curacao over ice in a highball glass. Fill with lemonade, top with the cherry, and serve.</td>
+      <td><b>Instructions:</b> Pour all ingredients into shaker with ice cubes. Shake well. Strain into chilled cocktail glass. Garnish with a lemon twist and a maraschino cherry. Serve without a straw.</td>
     </tr>
   </table>
 </div>
@@ -97,13 +97,13 @@ Q:	How many hardware engineers does it take to change a light bulb?A:	None.  We'
 <br>
 </details>
 
-**15 day before 2027 ⏱** days before new year
+**14 day before 2027 ⏱** days before new year
 
 <div align="left">
-  Today's weather for <img src="https://cdn-icons-png.flaticon.com/512/197/197560.png" width="13"/> <b>Grenoble, France</b>: <b>6°C (felt 5.58°C), overcast clouds</b>.
+  Today's weather for <img src="https://cdn-icons-png.flaticon.com/512/197/197560.png" width="13"/> <b>Grenoble, France</b>: <b>5°C (felt 2.58°C), overcast clouds</b>.
   </div>
 <div align="left">
-  The sun ☀️ rise 🌄 at 08:09 and sets 🌇 at 16:55
+  The sun ☀️ rise 🌄 at 08:10 and sets 🌇 at 16:56
   </div>
 <br>
 
@@ -117,7 +117,7 @@ Q:	How many hardware engineers does it take to change a light bulb?A:	None.  We'
   </div>
 <div align="center">
   <sub>
-  Last update on Thu Dec 17 2026
+  Last update on Fri Dec 18 2026
   </div>
 <br>
 
