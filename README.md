@@ -29,7 +29,7 @@ My fascination with technology extends beyond my professional life, finding root
 
 🌐 On my GitHub, I love to share projects close to my heart, reflecting my journey and discoveries in embedded systems, particularly focusing on STM32 projects.
 
-🍽️ "Your body is a reflection of what you eat" they say, and in that spirit, I'd say I'm a 🧇
+🍽️ "Your body is a reflection of what you eat" they say, and in that spirit, I'd say I'm a 🍫
 
 🍹 Outside of tech, I have a budding interest in mixology. Learning the art of crafting beautiful cocktails not only satisfies my curiosity but also adds a touch of elegance to my day. Speaking of which, check out the <a href="#cocktail">"Cocktail of the Day"</a> section below!
 
@@ -64,7 +64,7 @@ Random Stuff (for fun)
 
 <details>
   <summary>🥠 Fortune cookie</summary>
-Q:	Minnesotans ask, "Why aren't there more pharmacists from Alabama?"A:	Easy.  It's because they can't figure out how to get the little	bottles into the typewriter.
+Q:	Why did the lone ranger kill Tonto?A:	He found out what "kimosabe" really means.
 </details>
 
 <details>
@@ -74,19 +74,19 @@ Q:	Minnesotans ask, "Why aren't there more pharmacists from Alabama?"A:	Easy.  I
 <div align="center">
   <table>
     <tr>
-      <td><div align="center"><strong>Casino</strong></div></td>
+      <td><div align="center"><strong>Gin Squirt</strong></div></td>
     </tr>
     <tr>
-      <td><div align="center"><img alt="Cocktail Image" src="https://www.thecocktaildb.com/images/media/drink/1mvjxg1504348579.jpg/preview" /></div></td>
+      <td><div align="center"><img alt="Cocktail Image" src="https://www.thecocktaildb.com/images/media/drink/xrbhz61504883702.jpg/preview" /></div></td>
     </tr>
     <tr>
-      <td><b>Type of glass:</b> Cocktail glass</td>
+      <td><b>Type of glass:</b> Highball glass</td>
     </tr>
     <tr>
-      <td><b>Ingredients:</b> 2 oz  Gin, 1/4 tsp  Maraschino liqueur, 1/4 tsp  Lemon juice, 2 dashes  Orange bitters, 1  Cherry</td>
+      <td><b>Ingredients:</b> 1 1/2 oz  Gin, 1 tsp  Grenadine, 1 tblsp  Powdered sugar, 3 chunks Pineapple, 2  Strawberries, Carbonated water</td>
     </tr>
     <tr>
-      <td><b>Instructions:</b> Pour all ingredients into shaker with ice cubes. Shake well. Strain into chilled cocktail glass. Garnish with a lemon twist and a maraschino cherry. Serve without a straw.</td>
+      <td><b>Instructions:</b> Stir gin, grenadine, and powdered sugar with ice and strain into a highball glass over ice cubes. Fill with carbonated water and stir. Decorate with the pineapple chunks and the strawberries and serve.</td>
     </tr>
   </table>
 </div>
@@ -97,10 +97,10 @@ Q:	Minnesotans ask, "Why aren't there more pharmacists from Alabama?"A:	Easy.  I
 <br>
 </details>
 
-**14 day before 2027 ⏱** days before new year
+**13 day before 2027 ⏱** days before new year
 
 <div align="left">
-  Today's weather for <img src="https://cdn-icons-png.flaticon.com/512/197/197560.png" width="13"/> <b>Grenoble, France</b>: <b>5°C (felt 2.58°C), overcast clouds</b>.
+  Today's weather for <img src="https://cdn-icons-png.flaticon.com/512/197/197560.png" width="13"/> <b>Grenoble, France</b>: <b>5°C (felt 2.61°C), overcast clouds</b>.
   </div>
 <div align="left">
   The sun ☀️ rise 🌄 at 08:10 and sets 🌇 at 16:56
@@ -117,7 +117,7 @@ Q:	Minnesotans ask, "Why aren't there more pharmacists from Alabama?"A:	Easy.  I
   </div>
 <div align="center">
   <sub>
-  Last update on Fri Dec 18 2026
+  Last update on Sat Dec 19 2026
   </div>
 <br>
 
