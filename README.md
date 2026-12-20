@@ -4,7 +4,7 @@
 <h1 align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner_dark_theme/dark-banner-1.png">
-    <source media="(prefers-color-scheme: light)" srcset="assets/banner_light_theme/light-banner-lego-minifigure.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner_light_theme/light-banner-1.png">
     <img alt="TEXT" src="assets/banner_light_theme/<#banner_light>">
   </picture>
 </h1>
@@ -64,7 +64,7 @@ Random Stuff (for fun)
 
 <details>
   <summary>🥠 Fortune cookie</summary>
-Q:	Why did the lone ranger kill Tonto?A:	He found out what "kimosabe" really means.
+Your true value depends entirely on what you are compared with.
 </details>
 
 <details>
@@ -74,19 +74,19 @@ Q:	Why did the lone ranger kill Tonto?A:	He found out what "kimosabe" really mea
 <div align="center">
   <table>
     <tr>
-      <td><div align="center"><strong>Gin Squirt</strong></div></td>
+      <td><div align="center"><strong>Rum Old-fashioned</strong></div></td>
     </tr>
     <tr>
-      <td><div align="center"><img alt="Cocktail Image" src="https://www.thecocktaildb.com/images/media/drink/xrbhz61504883702.jpg/preview" /></div></td>
+      <td><div align="center"><img alt="Cocktail Image" src="https://www.thecocktaildb.com/images/media/drink/otn2011504820649.jpg/preview" /></div></td>
     </tr>
     <tr>
-      <td><b>Type of glass:</b> Highball glass</td>
+      <td><b>Type of glass:</b> Old-fashioned glass</td>
     </tr>
     <tr>
-      <td><b>Ingredients:</b> 1 1/2 oz  Gin, 1 tsp  Grenadine, 1 tblsp  Powdered sugar, 3 chunks Pineapple, 2  Strawberries, Carbonated water</td>
+      <td><b>Ingredients:</b> 1 1/2 oz  Light rum, 1 tsp  151 proof rum, 1/2 tsp  Powdered sugar, 1 dash  Bitters, 1 tsp  Water, Twist of  Lime peel</td>
     </tr>
     <tr>
-      <td><b>Instructions:</b> Stir gin, grenadine, and powdered sugar with ice and strain into a highball glass over ice cubes. Fill with carbonated water and stir. Decorate with the pineapple chunks and the strawberries and serve.</td>
+      <td><b>Instructions:</b> Stir powdered sugar, water, and bitters in an old-fashioned glass. When sugar has dissolved add ice cubes and light rum. Add the twist of lime peel, float 151 proof rum on top, and serve.</td>
     </tr>
   </table>
 </div>
@@ -97,13 +97,13 @@ Q:	Why did the lone ranger kill Tonto?A:	He found out what "kimosabe" really mea
 <br>
 </details>
 
-**13 day before 2027 ⏱** days before new year
+**12 day before 2027 ⏱** days before new year
 
 <div align="left">
-  Today's weather for <img src="https://cdn-icons-png.flaticon.com/512/197/197560.png" width="13"/> <b>Grenoble, France</b>: <b>5°C (felt 2.61°C), overcast clouds</b>.
+  Today's weather for <img src="https://cdn-icons-png.flaticon.com/512/197/197560.png" width="13"/> <b>Grenoble, France</b>: <b>0°C (felt -2.03°C), broken clouds</b>.
   </div>
 <div align="left">
-  The sun ☀️ rise 🌄 at 08:10 and sets 🌇 at 16:56
+  The sun ☀️ rise 🌄 at 08:11 and sets 🌇 at 16:56
   </div>
 <br>
 
@@ -117,7 +117,7 @@ Q:	Why did the lone ranger kill Tonto?A:	He found out what "kimosabe" really mea
   </div>
 <div align="center">
   <sub>
-  Last update on Sat Dec 19 2026
+  Last update on Sun Dec 20 2026
   </div>
 <br>
 
