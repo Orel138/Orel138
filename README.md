@@ -4,7 +4,7 @@
 <h1 align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner_dark_theme/dark-banner-1.png">
-    <source media="(prefers-color-scheme: light)" srcset="assets/banner_light_theme/light-banner-lego-minifigure.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner_light_theme/light-banner-darth-vader.png">
     <img alt="TEXT" src="assets/banner_light_theme/<#banner_light>">
   </picture>
 </h1>
@@ -29,7 +29,7 @@ My fascination with technology extends beyond my professional life, finding root
 
 🌐 On my GitHub, I love to share projects close to my heart, reflecting my journey and discoveries in embedded systems, particularly focusing on STM32 projects.
 
-🍽️ "Your body is a reflection of what you eat" they say, and in that spirit, I'd say I'm a 🎂
+🍽️ "Your body is a reflection of what you eat" they say, and in that spirit, I'd say I'm a 🧁
 
 🍹 Outside of tech, I have a budding interest in mixology. Learning the art of crafting beautiful cocktails not only satisfies my curiosity but also adds a touch of elegance to my day. Speaking of which, check out the <a href="#cocktail">"Cocktail of the Day"</a> section below!
 
@@ -64,7 +64,7 @@ Random Stuff (for fun)
 
 <details>
   <summary>🥠 Fortune cookie</summary>
-You may be gone tomorrow, but that doesn't mean that you weren't here today.
+Q:	What do you call a blind pre-historic animal?A:	Diyathinkhesaurus.Q:	What do you call a blind pre-historic animal with a dog?A:	Diyathinkhesaurus Rex.
 </details>
 
 <details>
@@ -74,19 +74,19 @@ You may be gone tomorrow, but that doesn't mean that you weren't here today.
 <div align="center">
   <table>
     <tr>
-      <td><div align="center"><strong>Pink Panty Pulldowns</strong></div></td>
+      <td><div align="center"><strong>Winter Rita</strong></div></td>
     </tr>
     <tr>
-      <td><div align="center"><img alt="Cocktail Image" src="https://www.thecocktaildb.com/images/media/drink/squsuy1468926657.jpg/preview" /></div></td>
+      <td><div align="center"><img alt="Cocktail Image" src="https://www.thecocktaildb.com/images/media/drink/fwpd0v1614006733.jpg/preview" /></div></td>
     </tr>
     <tr>
-      <td><b>Type of glass:</b> Collins Glass</td>
+      <td><b>Type of glass:</b> Highball Glass</td>
     </tr>
     <tr>
-      <td><b>Ingredients:</b> 1 L  Sprite, 2 cups  Pink lemonade, 2 cups  Vodka</td>
+      <td><b>Ingredients:</b> 1 2/3 oz Tequila, 1/4 oz Campari, 3/4 oz Lime Juice, 1/2 oz Orange Juice, 1/2 oz Rosemary Syrup, Dash Salt</td>
     </tr>
     <tr>
-      <td><b>Instructions:</b> Shake well</td>
+      <td><b>Instructions:</b> Salt rim. Combine all ingredients, shake with ice, and strain over fresh ice.⠀</td>
     </tr>
   </table>
 </div>
@@ -97,13 +97,13 @@ You may be gone tomorrow, but that doesn't mean that you weren't here today.
 <br>
 </details>
 
-**10 day before 2027 ⏱** days before new year
+**9 day before 2027 ⏱** days before new year
 
 <div align="left">
-  Today's weather for <img src="https://cdn-icons-png.flaticon.com/512/197/197560.png" width="13"/> <b>Grenoble, France</b>: <b>-2°C (felt -2.46°C), snow</b>.
+  Today's weather for <img src="https://cdn-icons-png.flaticon.com/512/197/197560.png" width="13"/> <b>Grenoble, France</b>: <b>-1°C (felt -4.25°C), overcast clouds</b>.
   </div>
 <div align="left">
-  The sun ☀️ rise 🌄 at 08:12 and sets 🌇 at 16:57
+  The sun ☀️ rise 🌄 at 08:13 and sets 🌇 at 16:58
   </div>
 <br>
 
@@ -117,7 +117,7 @@ You may be gone tomorrow, but that doesn't mean that you weren't here today.
   </div>
 <div align="center">
   <sub>
-  Last update on Tue Dec 22 2026
+  Last update on Wed Dec 23 2026
   </div>
 <br>
 
