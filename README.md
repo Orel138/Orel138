@@ -29,7 +29,7 @@ My fascination with technology extends beyond my professional life, finding root
 
 🌐 On my GitHub, I love to share projects close to my heart, reflecting my journey and discoveries in embedded systems, particularly focusing on STM32 projects.
 
-🍽️ "Your body is a reflection of what you eat" they say, and in that spirit, I'd say I'm a 🧁
+🍽️ "Your body is a reflection of what you eat" they say, and in that spirit, I'd say I'm a 🍧
 
 🍹 Outside of tech, I have a budding interest in mixology. Learning the art of crafting beautiful cocktails not only satisfies my curiosity but also adds a touch of elegance to my day. Speaking of which, check out the <a href="#cocktail">"Cocktail of the Day"</a> section below!
 
@@ -64,7 +64,7 @@ Random Stuff (for fun)
 
 <details>
   <summary>🥠 Fortune cookie</summary>
-Q:	What do you call a blind pre-historic animal?A:	Diyathinkhesaurus.Q:	What do you call a blind pre-historic animal with a dog?A:	Diyathinkhesaurus Rex.
+I will honour Christmas in my heart, and try to keep it all the year.  Iwill live in the Past, the Present, and the Future.  The Spirits of allThree shall strive within me.  I will not shut out the lessons that theyteach.  Oh, tell me that I may sponge away the writing on this stone!		-- Charles Dickens
 </details>
 
 <details>
@@ -74,19 +74,19 @@ Q:	What do you call a blind pre-historic animal?A:	Diyathinkhesaurus.Q:	What do 
 <div align="center">
   <table>
     <tr>
-      <td><div align="center"><strong>Winter Rita</strong></div></td>
+      <td><div align="center"><strong>Blackthorn</strong></div></td>
     </tr>
     <tr>
-      <td><div align="center"><img alt="Cocktail Image" src="https://www.thecocktaildb.com/images/media/drink/fwpd0v1614006733.jpg/preview" /></div></td>
+      <td><div align="center"><img alt="Cocktail Image" src="https://www.thecocktaildb.com/images/media/drink/dgj92f1616098672.jpg/preview" /></div></td>
     </tr>
     <tr>
-      <td><b>Type of glass:</b> Highball Glass</td>
+      <td><b>Type of glass:</b> Cocktail glass</td>
     </tr>
     <tr>
-      <td><b>Ingredients:</b> 1 2/3 oz Tequila, 1/4 oz Campari, 3/4 oz Lime Juice, 1/2 oz Orange Juice, 1/2 oz Rosemary Syrup, Dash Salt</td>
+      <td><b>Ingredients:</b> 1 oz  Sweet Vermouth, 1 1/2 oz  Sloe gin, 1 twist of  Lemon peel</td>
     </tr>
     <tr>
-      <td><b>Instructions:</b> Salt rim. Combine all ingredients, shake with ice, and strain over fresh ice.⠀</td>
+      <td><b>Instructions:</b> Stir sloe gin and vermouth with ice and strain into a cocktail glass. Add the twist of lemon peel and serve.</td>
     </tr>
   </table>
 </div>
@@ -97,10 +97,10 @@ Q:	What do you call a blind pre-historic animal?A:	Diyathinkhesaurus.Q:	What do 
 <br>
 </details>
 
-**9 day before 2027 ⏱** days before new year
+**8 day before 2027 ⏱** days before new year
 
 <div align="left">
-  Today's weather for <img src="https://cdn-icons-png.flaticon.com/512/197/197560.png" width="13"/> <b>Grenoble, France</b>: <b>-1°C (felt -4.25°C), overcast clouds</b>.
+  Today's weather for <img src="https://cdn-icons-png.flaticon.com/512/197/197560.png" width="13"/> <b>Grenoble, France</b>: <b>3°C (felt 2.54°C), broken clouds</b>.
   </div>
 <div align="left">
   The sun ☀️ rise 🌄 at 08:13 and sets 🌇 at 16:58
@@ -117,7 +117,7 @@ Q:	What do you call a blind pre-historic animal?A:	Diyathinkhesaurus.Q:	What do 
   </div>
 <div align="center">
   <sub>
-  Last update on Wed Dec 23 2026
+  Last update on Thu Dec 24 2026
   </div>
 <br>
 
