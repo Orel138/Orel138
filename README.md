@@ -4,7 +4,7 @@
 <h1 align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner_dark_theme/dark-banner-1.png">
-    <source media="(prefers-color-scheme: light)" srcset="assets/banner_light_theme/light-banner-darth-vader.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner_light_theme/light-banner-1.png">
     <img alt="TEXT" src="assets/banner_light_theme/<#banner_light>">
   </picture>
 </h1>
@@ -29,7 +29,7 @@ My fascination with technology extends beyond my professional life, finding root
 
 🌐 On my GitHub, I love to share projects close to my heart, reflecting my journey and discoveries in embedded systems, particularly focusing on STM32 projects.
 
-🍽️ "Your body is a reflection of what you eat" they say, and in that spirit, I'd say I'm a 🍧
+🍽️ "Your body is a reflection of what you eat" they say, and in that spirit, I'd say I'm a 🥐
 
 🍹 Outside of tech, I have a budding interest in mixology. Learning the art of crafting beautiful cocktails not only satisfies my curiosity but also adds a touch of elegance to my day. Speaking of which, check out the <a href="#cocktail">"Cocktail of the Day"</a> section below!
 
@@ -64,7 +64,7 @@ Random Stuff (for fun)
 
 <details>
   <summary>🥠 Fortune cookie</summary>
-I will honour Christmas in my heart, and try to keep it all the year.  Iwill live in the Past, the Present, and the Future.  The Spirits of allThree shall strive within me.  I will not shut out the lessons that theyteach.  Oh, tell me that I may sponge away the writing on this stone!		-- Charles Dickens
+FORTUNE PROVIDES QUESTIONS FOR THE GREAT ANSWERS: #21A:	Dr. Livingston I. Presume.Q:	What's Dr. Presume's full name?
 </details>
 
 <details>
@@ -74,19 +74,19 @@ I will honour Christmas in my heart, and try to keep it all the year.  Iwill liv
 <div align="center">
   <table>
     <tr>
-      <td><div align="center"><strong>Blackthorn</strong></div></td>
+      <td><div align="center"><strong>Fuzzy Asshole</strong></div></td>
     </tr>
     <tr>
-      <td><div align="center"><img alt="Cocktail Image" src="https://www.thecocktaildb.com/images/media/drink/dgj92f1616098672.jpg/preview" /></div></td>
+      <td><div align="center"><img alt="Cocktail Image" src="https://www.thecocktaildb.com/images/media/drink/wrvpuu1472667898.jpg/preview" /></div></td>
     </tr>
     <tr>
-      <td><b>Type of glass:</b> Cocktail glass</td>
+      <td><b>Type of glass:</b> Coffee mug</td>
     </tr>
     <tr>
-      <td><b>Ingredients:</b> 1 oz  Sweet Vermouth, 1 1/2 oz  Sloe gin, 1 twist of  Lemon peel</td>
+      <td><b>Ingredients:</b> 1/2  Coffee, 1/2  Peach schnapps</td>
     </tr>
     <tr>
-      <td><b>Instructions:</b> Stir sloe gin and vermouth with ice and strain into a cocktail glass. Add the twist of lemon peel and serve.</td>
+      <td><b>Instructions:</b> fill coffe mug half full of coffee. Fill the other half full of Peach Schnapps. Stir and drink while hot.</td>
     </tr>
   </table>
 </div>
@@ -97,13 +97,13 @@ I will honour Christmas in my heart, and try to keep it all the year.  Iwill liv
 <br>
 </details>
 
-**8 day before 2027 ⏱** days before new year
+**7 day before 2027 ⏱** days before new year
 
 <div align="left">
-  Today's weather for <img src="https://cdn-icons-png.flaticon.com/512/197/197560.png" width="13"/> <b>Grenoble, France</b>: <b>3°C (felt 2.54°C), broken clouds</b>.
+  Today's weather for <img src="https://cdn-icons-png.flaticon.com/512/197/197560.png" width="13"/> <b>Grenoble, France</b>: <b>3°C (felt 3.09°C), overcast clouds</b>.
   </div>
 <div align="left">
-  The sun ☀️ rise 🌄 at 08:13 and sets 🌇 at 16:58
+  The sun ☀️ rise 🌄 at 08:13 and sets 🌇 at 16:59
   </div>
 <br>
 
@@ -117,7 +117,7 @@ I will honour Christmas in my heart, and try to keep it all the year.  Iwill liv
   </div>
 <div align="center">
   <sub>
-  Last update on Thu Dec 24 2026
+  Last update on Fri Dec 25 2026
   </div>
 <br>
 
