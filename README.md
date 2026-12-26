@@ -29,7 +29,7 @@ My fascination with technology extends beyond my professional life, finding root
 
 🌐 On my GitHub, I love to share projects close to my heart, reflecting my journey and discoveries in embedded systems, particularly focusing on STM32 projects.
 
-🍽️ "Your body is a reflection of what you eat" they say, and in that spirit, I'd say I'm a 🥐
+🍽️ "Your body is a reflection of what you eat" they say, and in that spirit, I'd say I'm a 🍩
 
 🍹 Outside of tech, I have a budding interest in mixology. Learning the art of crafting beautiful cocktails not only satisfies my curiosity but also adds a touch of elegance to my day. Speaking of which, check out the <a href="#cocktail">"Cocktail of the Day"</a> section below!
 
@@ -64,7 +64,7 @@ Random Stuff (for fun)
 
 <details>
   <summary>🥠 Fortune cookie</summary>
-FORTUNE PROVIDES QUESTIONS FOR THE GREAT ANSWERS: #21A:	Dr. Livingston I. Presume.Q:	What's Dr. Presume's full name?
+Q:	What do you get when you cross the Godfather with an attorney?A:	An offer you can't understand.
 </details>
 
 <details>
@@ -74,19 +74,19 @@ FORTUNE PROVIDES QUESTIONS FOR THE GREAT ANSWERS: #21A:	Dr. Livingston I. Presum
 <div align="center">
   <table>
     <tr>
-      <td><div align="center"><strong>Fuzzy Asshole</strong></div></td>
+      <td><div align="center"><strong>Hot Creamy Bush</strong></div></td>
     </tr>
     <tr>
-      <td><div align="center"><img alt="Cocktail Image" src="https://www.thecocktaildb.com/images/media/drink/wrvpuu1472667898.jpg/preview" /></div></td>
+      <td><div align="center"><img alt="Cocktail Image" src="https://www.thecocktaildb.com/images/media/drink/spvrtp1472668037.jpg/preview" /></div></td>
     </tr>
     <tr>
-      <td><b>Type of glass:</b> Coffee mug</td>
+      <td><b>Type of glass:</b> Irish coffee cup</td>
     </tr>
     <tr>
-      <td><b>Ingredients:</b> 1/2  Coffee, 1/2  Peach schnapps</td>
+      <td><b>Ingredients:</b> 1 shot  Irish whiskey, 3/4 shot  Baileys irish cream, 6 oz hot  Coffee</td>
     </tr>
     <tr>
-      <td><b>Instructions:</b> fill coffe mug half full of coffee. Fill the other half full of Peach Schnapps. Stir and drink while hot.</td>
+      <td><b>Instructions:</b> Combine all ingredients in glass</td>
     </tr>
   </table>
 </div>
@@ -97,13 +97,13 @@ FORTUNE PROVIDES QUESTIONS FOR THE GREAT ANSWERS: #21A:	Dr. Livingston I. Presum
 <br>
 </details>
 
-**7 day before 2027 ⏱** days before new year
+**6 day before 2027 ⏱** days before new year
 
 <div align="left">
-  Today's weather for <img src="https://cdn-icons-png.flaticon.com/512/197/197560.png" width="13"/> <b>Grenoble, France</b>: <b>3°C (felt 3.09°C), overcast clouds</b>.
+  Today's weather for <img src="https://cdn-icons-png.flaticon.com/512/197/197560.png" width="13"/> <b>Grenoble, France</b>: <b>4°C (felt 4.2°C), scattered clouds</b>.
   </div>
 <div align="left">
-  The sun ☀️ rise 🌄 at 08:13 and sets 🌇 at 16:59
+  The sun ☀️ rise 🌄 at 08:14 and sets 🌇 at 16:59
   </div>
 <br>
 
@@ -117,7 +117,7 @@ FORTUNE PROVIDES QUESTIONS FOR THE GREAT ANSWERS: #21A:	Dr. Livingston I. Presum
   </div>
 <div align="center">
   <sub>
-  Last update on Fri Dec 25 2026
+  Last update on Sat Dec 26 2026
   </div>
 <br>
 
