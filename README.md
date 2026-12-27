@@ -29,7 +29,7 @@ My fascination with technology extends beyond my professional life, finding root
 
 🌐 On my GitHub, I love to share projects close to my heart, reflecting my journey and discoveries in embedded systems, particularly focusing on STM32 projects.
 
-🍽️ "Your body is a reflection of what you eat" they say, and in that spirit, I'd say I'm a 🍩
+🍽️ "Your body is a reflection of what you eat" they say, and in that spirit, I'd say I'm a 🥯
 
 🍹 Outside of tech, I have a budding interest in mixology. Learning the art of crafting beautiful cocktails not only satisfies my curiosity but also adds a touch of elegance to my day. Speaking of which, check out the <a href="#cocktail">"Cocktail of the Day"</a> section below!
 
@@ -64,7 +64,7 @@ Random Stuff (for fun)
 
 <details>
   <summary>🥠 Fortune cookie</summary>
-Q:	What do you get when you cross the Godfather with an attorney?A:	An offer you can't understand.
+Q:	What do you get when you cross a mobster with an international standard?A:	You get someone who makes you an offer that you can't understand!
 </details>
 
 <details>
@@ -74,19 +74,21 @@ Q:	What do you get when you cross the Godfather with an attorney?A:	An offer you
 <div align="center">
   <table>
     <tr>
-      <td><div align="center"><strong>Hot Creamy Bush</strong></div></td>
+      <td><div align="center"><strong>Salted Toffee Martini</strong></div></td>
     </tr>
     <tr>
-      <td><div align="center"><img alt="Cocktail Image" src="https://www.thecocktaildb.com/images/media/drink/spvrtp1472668037.jpg/preview" /></div></td>
+      <td><div align="center"><img alt="Cocktail Image" src="https://www.thecocktaildb.com/images/media/drink/3s6mlr1509551211.jpg/preview" /></div></td>
     </tr>
     <tr>
-      <td><b>Type of glass:</b> Irish coffee cup</td>
+      <td><b>Type of glass:</b> Cocktail glass</td>
     </tr>
     <tr>
-      <td><b>Ingredients:</b> 1 shot  Irish whiskey, 3/4 shot  Baileys irish cream, 6 oz hot  Coffee</td>
+      <td><b>Ingredients:</b> 50 ml  Gin, 30 ml  Chocolate liqueur, 15 ml Amaretto, Garnish Chocolate Sauce, Grated Salted Chocolate</td>
     </tr>
     <tr>
-      <td><b>Instructions:</b> Combine all ingredients in glass</td>
+      <td><b>Instructions:</b> Add ice, toffee gin, chocolate liqueur and Amaretto to a cocktail shaker and shake vigorously. 
+Pour the chocolate syrup into a saucer and dip the top of a martini glass into the sauce. Grate some of the Willie\'s sea salt chocolate into another saucer and dip the coated glass, so the flakes stick to the sauce, creating a chocolate rim!
+Pour the contents of the shaker into your chocolatey glass and sprinkle with more grated chocolate - enjoy!  </td>
     </tr>
   </table>
 </div>
@@ -97,13 +99,13 @@ Q:	What do you get when you cross the Godfather with an attorney?A:	An offer you
 <br>
 </details>
 
-**6 day before 2027 ⏱** days before new year
+**5 day before 2027 ⏱** days before new year
 
 <div align="left">
-  Today's weather for <img src="https://cdn-icons-png.flaticon.com/512/197/197560.png" width="13"/> <b>Grenoble, France</b>: <b>4°C (felt 4.2°C), scattered clouds</b>.
+  Today's weather for <img src="https://cdn-icons-png.flaticon.com/512/197/197560.png" width="13"/> <b>Grenoble, France</b>: <b>0°C (felt -2.86°C), overcast clouds</b>.
   </div>
 <div align="left">
-  The sun ☀️ rise 🌄 at 08:14 and sets 🌇 at 16:59
+  The sun ☀️ rise 🌄 at 08:14 and sets 🌇 at 17:00
   </div>
 <br>
 
@@ -117,7 +119,7 @@ Q:	What do you get when you cross the Godfather with an attorney?A:	An offer you
   </div>
 <div align="center">
   <sub>
-  Last update on Sat Dec 26 2026
+  Last update on Sun Dec 27 2026
   </div>
 <br>
 
