@@ -4,7 +4,7 @@
 <h1 align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner_dark_theme/dark-banner-1.png">
-    <source media="(prefers-color-scheme: light)" srcset="assets/banner_light_theme/light-banner-1.png">
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner_light_theme/light-banner-darth-vader.png">
     <img alt="TEXT" src="assets/banner_light_theme/<#banner_light>">
   </picture>
 </h1>
@@ -29,7 +29,7 @@ My fascination with technology extends beyond my professional life, finding root
 
 🌐 On my GitHub, I love to share projects close to my heart, reflecting my journey and discoveries in embedded systems, particularly focusing on STM32 projects.
 
-🍽️ "Your body is a reflection of what you eat" they say, and in that spirit, I'd say I'm a 🥯
+🍽️ "Your body is a reflection of what you eat" they say, and in that spirit, I'd say I'm a 🍰
 
 🍹 Outside of tech, I have a budding interest in mixology. Learning the art of crafting beautiful cocktails not only satisfies my curiosity but also adds a touch of elegance to my day. Speaking of which, check out the <a href="#cocktail">"Cocktail of the Day"</a> section below!
 
@@ -64,7 +64,7 @@ Random Stuff (for fun)
 
 <details>
   <summary>🥠 Fortune cookie</summary>
-Q:	What do you get when you cross a mobster with an international standard?A:	You get someone who makes you an offer that you can't understand!
+Your nature demands love and your happiness depends on it.
 </details>
 
 <details>
@@ -74,21 +74,19 @@ Q:	What do you get when you cross a mobster with an international standard?A:	Yo
 <div align="center">
   <table>
     <tr>
-      <td><div align="center"><strong>Salted Toffee Martini</strong></div></td>
+      <td><div align="center"><strong>Amaretto Tea</strong></div></td>
     </tr>
     <tr>
-      <td><div align="center"><img alt="Cocktail Image" src="https://www.thecocktaildb.com/images/media/drink/3s6mlr1509551211.jpg/preview" /></div></td>
+      <td><div align="center"><img alt="Cocktail Image" src="https://www.thecocktaildb.com/images/media/drink/b7qzo21493070167.jpg/preview" /></div></td>
     </tr>
     <tr>
-      <td><b>Type of glass:</b> Cocktail glass</td>
+      <td><b>Type of glass:</b> Pousse cafe glass</td>
     </tr>
     <tr>
-      <td><b>Ingredients:</b> 50 ml  Gin, 30 ml  Chocolate liqueur, 15 ml Amaretto, Garnish Chocolate Sauce, Grated Salted Chocolate</td>
+      <td><b>Ingredients:</b> 6 oz hot  Tea, 2 oz  Amaretto, Chilled  Whipped cream</td>
     </tr>
     <tr>
-      <td><b>Instructions:</b> Add ice, toffee gin, chocolate liqueur and Amaretto to a cocktail shaker and shake vigorously. 
-Pour the chocolate syrup into a saucer and dip the top of a martini glass into the sauce. Grate some of the Willie\'s sea salt chocolate into another saucer and dip the coated glass, so the flakes stick to the sauce, creating a chocolate rim!
-Pour the contents of the shaker into your chocolatey glass and sprinkle with more grated chocolate - enjoy!  </td>
+      <td><b>Instructions:</b> Pour hot tea into a pousse-cafe glass, using a spoon in glass to prevent cracking. Add amaretto, but do not stir. Top with chilled whipped cream and serve.</td>
     </tr>
   </table>
 </div>
@@ -99,13 +97,13 @@ Pour the contents of the shaker into your chocolatey glass and sprinkle with mor
 <br>
 </details>
 
-**5 day before 2027 ⏱** days before new year
+**3 day before 2027 ⏱** days before new year
 
 <div align="left">
-  Today's weather for <img src="https://cdn-icons-png.flaticon.com/512/197/197560.png" width="13"/> <b>Grenoble, France</b>: <b>0°C (felt -2.86°C), overcast clouds</b>.
+  Today's weather for <img src="https://cdn-icons-png.flaticon.com/512/197/197560.png" width="13"/> <b>Grenoble, France</b>: <b>3°C (felt 0.63°C), overcast clouds</b>.
   </div>
 <div align="left">
-  The sun ☀️ rise 🌄 at 08:14 and sets 🌇 at 17:00
+  The sun ☀️ rise 🌄 at 08:14 and sets 🌇 at 17:01
   </div>
 <br>
 
@@ -119,7 +117,7 @@ Pour the contents of the shaker into your chocolatey glass and sprinkle with mor
   </div>
 <div align="center">
   <sub>
-  Last update on Sun Dec 27 2026
+  Last update on Mon Dec 28 2026
   </div>
 <br>
 
