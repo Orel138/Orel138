@@ -29,7 +29,7 @@ My fascination with technology extends beyond my professional life, finding root
 
 🌐 On my GitHub, I love to share projects close to my heart, reflecting my journey and discoveries in embedded systems, particularly focusing on STM32 projects.
 
-🍽️ "Your body is a reflection of what you eat" they say, and in that spirit, I'd say I'm a 🧀
+🍽️ "Your body is a reflection of what you eat" they say, and in that spirit, I'd say I'm a 🍦
 
 🍹 Outside of tech, I have a budding interest in mixology. Learning the art of crafting beautiful cocktails not only satisfies my curiosity but also adds a touch of elegance to my day. Speaking of which, check out the <a href="#cocktail">"Cocktail of the Day"</a> section below!
 
@@ -64,7 +64,7 @@ Random Stuff (for fun)
 
 <details>
   <summary>🥠 Fortune cookie</summary>
-All say, "How hard it is that we have to die"--a strange complaint to come fromthe mouths of people who have had to live.		-- Mark Twain, "Pudd'nhead Wilson's Calendar"
+Q:	What do you call the money you pay to the government when	you ride into the country on the back of an elephant?A:	A howdah duty.
 </details>
 
 <details>
@@ -74,21 +74,19 @@ All say, "How hard it is that we have to die"--a strange complaint to come fromt
 <div align="center">
   <table>
     <tr>
-      <td><div align="center"><strong>Duchamp's Punch</strong></div></td>
+      <td><div align="center"><strong>Pink Lady</strong></div></td>
     </tr>
     <tr>
-      <td><div align="center"><img alt="Cocktail Image" src="https://www.thecocktaildb.com/images/media/drink/g51naw1485084685.jpg/preview" /></div></td>
+      <td><div align="center"><img alt="Cocktail Image" src="https://www.thecocktaildb.com/images/media/drink/5ia6j21504887829.jpg/preview" /></div></td>
     </tr>
     <tr>
-      <td><b>Type of glass:</b> Old-fashioned glass</td>
+      <td><b>Type of glass:</b> Cocktail glass</td>
     </tr>
     <tr>
-      <td><b>Ingredients:</b> 5 cl Pisco, 2.5 cl Lime Juice, 2.5 cl Pineapple Syrup, 1.5 cl St. Germain, 2 Dashes Angostura Bitters, Pinch Pepper, 2 sprigs Lavender</td>
+      <td><b>Ingredients:</b> 1 1/2 oz  Gin, 1 tsp  Grenadine, 1 tsp  Light cream, 1  Egg white</td>
     </tr>
     <tr>
-      <td><b>Instructions:</b> Shake all ingredients.
-Double strain in a chilled double old fashioned glass with abig ice cube.
-Garnish with a couple of lavender sprigs</td>
+      <td><b>Instructions:</b> Shake all ingredients with ice, strain into a cocktail glass, and serve.</td>
     </tr>
   </table>
 </div>
@@ -99,13 +97,13 @@ Garnish with a couple of lavender sprigs</td>
 <br>
 </details>
 
-**2 day before 2027 ⏱** days before new year
+**0 day before 2027 ⏱** days before new year
 
 <div align="left">
-  Today's weather for <img src="https://cdn-icons-png.flaticon.com/512/197/197560.png" width="13"/> <b>Grenoble, France</b>: <b>9°C (felt 8.14°C), overcast clouds</b>.
+  Today's weather for <img src="https://cdn-icons-png.flaticon.com/512/197/197560.png" width="13"/> <b>Grenoble, France</b>: <b>0°C (felt -0.24°C), few clouds</b>.
   </div>
 <div align="left">
-  The sun ☀️ rise 🌄 at 08:15 and sets 🌇 at 17:02
+  The sun ☀️ rise 🌄 at 08:15 and sets 🌇 at 17:03
   </div>
 <br>
 
@@ -119,7 +117,7 @@ Garnish with a couple of lavender sprigs</td>
   </div>
 <div align="center">
   <sub>
-  Last update on Wed Dec 30 2026
+  Last update on Thu Dec 31 2026
   </div>
 <br>
 
